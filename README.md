@@ -263,18 +263,6 @@ Through this project, I gained practical experience in:
 - Understanding frontend-backend communication.
 - Managing project source code using Git and GitHub.
 
-## 👩‍💻 Developer
-
-**Reshma Gollapalli**
-
-B.Tech – Computer Science and Engineering
-
-**Technical Interests:** Java Development | Full-Stack Development | Python | Artificial Intelligence | Generative AI
-
-📌 GitHub: [reshma18120](https://github.com/reshma18120)
-
----
-
 <p align="center">
   ⭐ If you find this project interesting, consider giving it a star!
 </p>
