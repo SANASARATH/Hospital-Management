@@ -148,8 +148,10 @@ Install the following tools before running the application:
 
 ### 1. Clone the Repository
 
+### 1. Clone the Repository
+
 ```bash
-git clone https://github.com/SANASARATH/Hospital-Management.git
+https://github.com/SANASARATH/Hospital-Management.git
 ```
 
 Navigate to the project directory:
