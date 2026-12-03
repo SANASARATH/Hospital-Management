@@ -149,7 +149,7 @@ Install the following tools before running the application:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/reshma18120/Hospital-appointment-management-system.git
+https://github.com/SANASARATH/Hospital-Management.git
 ```
 
 Navigate to the project directory:
